@@ -12,7 +12,7 @@
                                          
 *******************************************/
 // https://codeforces.com/problemset/problem/1914/D
-// There are 3! = 6 possible combinations only to get the ans
+// There are 27 possible combinations only to get the ans
 
 #include<bits/stdc++.h>
 using namespace std;
